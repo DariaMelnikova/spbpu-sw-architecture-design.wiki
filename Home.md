@@ -1,7 +1,7 @@
 # Навигация
 
-[Постановка задачи](https://github.com/DariaMelnikova/spbpu-sw-architecture-design/wiki/Постановка-задачи)
+ * [Постановка задачи](https://github.com/DariaMelnikova/spbpu-sw-architecture-design/wiki/Постановка-задачи)
 
-Варианты использования
+ * [Варианты использования](https://github.com/DariaMelnikova/spbpu-sw-architecture-design/wiki/Варианты-использования)
 
-Моделирование
+ * Моделирование
