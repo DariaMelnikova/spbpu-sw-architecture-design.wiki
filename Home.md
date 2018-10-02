@@ -16,5 +16,7 @@
 
  * [Тестирование](https://github.com/DariaMelnikova/spbpu-sw-architecture-design/wiki/Тестирование)
 
+ * [Интеграция](https://github.com/DariaMelnikova/spbpu-sw-architecture-design/wiki/Интеграция)
+
  * [Выводы](https://github.com/DariaMelnikova/spbpu-sw-architecture-design/wiki/Выводы)
 
